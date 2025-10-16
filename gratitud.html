@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gracias por Todo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .card-container {
+            perspective: 1000px;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 30px;
+            padding: 60px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .decorative-circle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.1;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .circle1 {
+            width: 300px;
+            height: 300px;
+            background: #667eea;
+            top: -100px;
+            right: -100px;
+        }
+
+        .circle2 {
+            width: 200px;
+            height: 200px;
+            background: #764ba2;
+            bottom: -50px;
+            left: -50px;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            50% {
+                transform: translate(20px, -20px) scale(1.1);
+            }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .graduation-cap {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 3em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            color: #764ba2;
+            font-size: 1.3em;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+            line-height: 1.8;
+            color: #333;
+            font-size: 1.1em;
+        }
+
+        .content p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .memories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .memory-item {
+            background: linear-gradient(135deg, #667eea15, #764ba215);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .memory-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .memory-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .memory-text {
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 50px;
+            font-style: italic;
+            color: #764ba2;
+            font-size: 1.2em;
+        }
+
+        .hearts {
+            text-align: center;
+            font-size: 2em;
+            margin-top: 30px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .quote {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px 0;
+            text-align: center;
+            font-size: 1.2em;
+            font-style: italic;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                padding: 30px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .graduation-cap {
+                font-size: 60px;
+            }
+
+            .memories {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <div class="decorative-circle circle1"></div>
+            <div class="decorative-circle circle2"></div>
+            
+            <div class="header">
+                <div class="graduation-cap">🎓</div>
+                <h1>Gracias por Todo</h1>
+                <div class="subtitle">Un hasta pronto lleno de gratitud</div>
+            </div>
+
+            <div class="content">
+                <p>
+                    Estimada <span class="highlight">Institución</span>,
+                </p>
+                
+                <p>
+                    Hoy llega el momento de cerrar un capítulo maravilloso de mi vida. Después de estos años de bachillerato, me llevo mucho más que conocimientos académicos: me llevo valores, amistades inolvidables y lecciones que me acompañarán siempre.
+                </p>
+
+                <div class="quote">
+                    "La educación es el arma más poderosa que puedes usar para cambiar el mundo"
+                    <br>- Nelson Mandela
+                </div>
+
+                <div class="memories">
+                    <div class="memory-item">
+                        <div class="memory-icon">📚</div>
+                        <div class="memory-text">Conocimientos que perdurarán</div>
+                    </div>
+                    <div class="memory-item">
+                        <div class="memory-icon">👥</div>
+                        <div class="memory-text">Amistades para toda la vida</div>
+                    </div>
+                    <div class="memory-item">
+                        <div class="memory-icon">⭐</div>
+                        <div class="memory-text">Sueños y metas alcanzadas</div>
+                    </div>
+                    <div class="memory-item">
+                        <div class="memory-icon">🏆</div>
+                        <div class="memory-text">Logros y aprendizajes</div>
+                    </div>
+                </div>
+
+                <p>
+                    Agradezco a cada maestro que compartió su sabiduría, a cada compañero que hizo más ligero el camino, y a esta institución que me brindó las herramientas para construir mi futuro. Cada clase, cada proyecto, cada momento vivido aquí ha dejado una huella imborrable en mi corazón.
+                </p>
+
+                <p>
+                    Me voy con la cabeza en alto, orgulloso de todo lo aprendido y emocionado por lo que viene. Aunque esta etapa termina, los valores que aquí sembré seguirán creciendo conmigo.
+                </p>
+
+                <div class="hearts">❤️💛💚</div>
+
+                <div class="signature">
+                    Con cariño y gratitud eterna,
+                    <br>
+                    <strong>Promoción 2025</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
